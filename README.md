@@ -31,8 +31,10 @@ ORDER BY trip_count DESC;
 ```
 
 ## 📈 Dashboard Preview
-![Dashboard Preview](dashboard.png)
 
+![Dashboard 1](T1.png)
+![Dashboard 2](T2.png)
+![Dashboard 3](T3.png)
 ## 💡 Key Insights
 * **Peak Demand Hours:** Identified the busiest pickup hours and high-traffic zones across NYC to optimize fleet availability.
 * **Revenue & Tipping Patterns:** Compared payment methods (Credit Card vs. Cash) and analyzed average tip percentages relative to trip distance.
