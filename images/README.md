@@ -8,25 +8,17 @@ Power BI report on NYC TLC yellow taxi trips, 2019–2020 (1 trip in 500 sample)
 - What should the owner remember and do?
 
 ## Key finding
-Trips fell 71.1% in 2020 (48,791 vs 168,547). ___ (your sentence for the story)
+Trips fell 71.1% in 2020 (48,791 vs 168,547), reaching a −96.6% drop in April and remaining well below 2019 levels through year-end.
 
-## What I did
-### 1. Data cleaning (Power Query)
+## 1. Data cleaning (Power Query)
 | Rule | What it removes | Rows left |
-|---|---|---|
-
+| ----- | ----- | ----- |
+| R1 | Pickups outside 2019–2020 (before 1/1/2019 or from 1/1/2021) | 217,908 |
+| R2 | Trips where dropoff is earlier than pickup | 217,868 |
+| R3 | Negative total_amount rows (refunds/cancellations) | 217,338 |
 
 Also: filled empty payment_type with 5 and RatecodeID with 99, added pickup_date, removed 5 unused columns (14 left).
-I kept 0-mile trips because ___ .
-
-![Power Query steps](YOUR_POWER_QUERY_IMAGE.png)
-
-### 2. Data model
-Star model: trips linked to dates, zones, payment_types and rate_codes.
-The dropoff relationship is inactive and used only through USERELATIONSHIP.
-
-![Model](YOUR_MODEL_IMAGE.png)
-
+I kept 0-mile trips because real trips can record 0 miles due to GPS/meter quirks or short/stationary fare events without invalidating the ride.
 ### 3. Measures (DAX)
 ```dax
 Trips = COUNTROWS(trips)
