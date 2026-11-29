@@ -19,6 +19,10 @@ Trips fell 71.1% in 2020 (48,791 vs 168,547), reaching a −96.6% drop in April 
 
 Also: filled empty payment_type with 5 and RatecodeID with 99, added pickup_date, removed 5 unused columns (14 left).
 I kept 0-mile trips because real trips can record 0 miles due to GPS/meter quirks or short/stationary fare events without invalidating the ride.
+### Row Count Screenshots (R1, R2, R3)
+- **R1 (217,908 rows):** ![R1 row count](R1S1.png)
+- **R2 (217,868 rows):** ![R2 row count](R1S2.png)
+- **R3 (217,338 rows):** ![R3 row count](R1S3.png)
 ### 3. Measures (DAX)
 ```dax
 Trips = COUNTROWS(trips)
