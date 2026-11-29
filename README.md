@@ -7,7 +7,13 @@ An end-to-end data analysis project designed to explore New York City taxi trip 
 * **Data Querying & Preparation:** SQL / Google BigQuery
 * **Data Visualization & BI:** Microsoft Power BI
 * **Data Modeling:** Star Schema & DAX Measures
-
+## 📊 2019–2020 YoY Impact & Sample Note (1 in 500)
+- **Data Sample:** Built on a fixed **1-in-500 sample** of NYC TLC Yellow Taxi trip records (`2019–2020`). Real-world trip and revenue totals are roughly **500x** the sample figures, and cash tips are not recorded in TLC data.
+- **Report Pages:**
+  - **Overview:** Tracks overall trip volume, revenue, average fare per trip, YoY change (`Trips YoY %`), monthly trend vs. prior year (`Trips LY`), payment methods, cumulative `Revenue YTD`, and `Card Tip %`.
+  - **Places:** Compares pickup boroughs (with `% of Trips`), Top 10 pickup and dropoff zones (`Dropoff Trips` via inactive `DOLocationID` relationship + `USERELATIONSHIP`), and airport pickups.
+  - **Story:** Highlights the 2020 drop, monthly recovery trajectory, and hardest-hit locations alongside next steps for fleet planning.
+- **Key DAX Measures:** `Trips`, `Revenue`, `Average per Trip`, `Trips LY`, `Trips YoY %`, `Revenue YTD`, `% of Trips`, `Dropoff Trips`, and `Card Tip %`.
 ## 🔍 SQL Data Preparation & Analysis
 Used SQL to clean raw trip records and aggregate key performance metrics for Power BI:
 
