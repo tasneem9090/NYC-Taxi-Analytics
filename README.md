@@ -49,8 +49,7 @@ ORDER BY trip_count DESC;
 - **Key Finding:** Yellow taxi trips fell **−71.1%** YoY in 2020 (from **168,547** to **48,791** in the sample), dropping as low as **−96.6%** in April 2020 while remaining heavily concentrated in Manhattan.
 - **Recommended Action:** Align fleet availability with higher-recovery demand zones and monitor revenue per trip alongside trip volume, keeping in mind that figures represent a **1-in-500** sample and exclude unrecorded cash tips.
 - 
-## 📂 Dataset Files
-The processed dataset and Power BI report file (`NYC-Taxi-Analytics.pbix`) used for this analytics dashboard are included in this repository.
+
 ### 🧩 Data Model & Relationships
 ![Data Model Relationships](images/R5.png)
 - **Active relationships:** `trips[pickup_date]` → `dates[date]`, `trips[PULocationID]` → `zones[LocationID]`, `trips[payment_type]` → `payment_types[payment_type]`, `trips[RatecodeID]` → `rate_codes[RatecodeID]` (Many-to-One, Single direction).
