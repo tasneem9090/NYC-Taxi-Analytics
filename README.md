@@ -52,6 +52,6 @@ ORDER BY trip_count DESC;
 ## 📂 Dataset Files
 The processed dataset and Power BI report file (`NYC-Taxi-Analytics.pbix`) used for this analytics dashboard are included in this repository.
 ### 🧩 Data Model & Relationships
-![Data Model Relationships](R5.png)
+![Data Model Relationships](images/R5.png)
 - **Active relationships:** `trips[pickup_date]` → `dates[date]`, `trips[PULocationID]` → `zones[LocationID]`, `trips[payment_type]` → `payment_types[payment_type]`, `trips[RatecodeID]` → `rate_codes[RatecodeID]` (Many-to-One, Single direction).
 - **Inactive relationship:** `trips[DOLocationID]` → `zones[LocationID]` (activated inside `Dropoff Trips` via `USERELATIONSHIP`).
