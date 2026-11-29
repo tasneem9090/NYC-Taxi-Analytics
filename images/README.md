@@ -24,7 +24,7 @@ I kept 0-mile trips because real trips can record 0 miles due to GPS/meter quirk
 - **R2 (217,868 rows):** ![S1R2.png](S1R2.png)
 - **R3 (217,338 rows):** ![S1_R3.pngt](S1_R3.png)
 - Removed unused columns (`VendorID`, `store_and_fwd_flag`, `extra`, `mta_tax`, `improvement_surcharge`), keeping **14 columns**.
-![14 columns remaining in trips](14_columns.png)
+![14 columns remaining in trips](R4.png)
 ### 3. Measures (DAX)
 ```dax
 Trips = COUNTROWS(trips)
