@@ -45,6 +45,9 @@ ORDER BY trip_count DESC;
 * **Peak Demand Hours:** Identified the busiest pickup hours and high-traffic zones across NYC to optimize fleet availability.
 * **Revenue & Tipping Patterns:** Compared payment methods (Credit Card vs. Cash) and analyzed average tip percentages relative to trip distance.
 * **Trip Duration & Distance:** Monitored seasonal and daily variations in trip lengths and fare amounts.
-
+### 🎯 Owner Takeaway & Next Step (2019–2020 Sample)
+- **Key Finding:** Yellow taxi trips fell **−71.1%** YoY in 2020 (from **168,547** to **48,791** in the sample), dropping as low as **−96.6%** in April 2020 while remaining heavily concentrated in Manhattan.
+- **Recommended Action:** Align fleet availability with higher-recovery demand zones and monitor revenue per trip alongside trip volume, keeping in mind that figures represent a **1-in-500** sample and exclude unrecorded cash tips.
+- 
 ## 📂 Dataset Files
 The processed dataset and Power BI report file (`NYC-Taxi-Analytics.pbix`) used for this analytics dashboard are included in this repository.
